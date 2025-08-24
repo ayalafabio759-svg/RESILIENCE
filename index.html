@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FaMonTo Calzados</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    .hero {
+      background: url("https://i.ibb.co/9pNhyrx/shoes.jpg") no-repeat center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      background: rgba(0,0,0,0.5);
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .producto {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .producto img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    .btn {
+      display: inline-block;
+      background: black;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>FaMonTo Calzados</h1>
+  <nav>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Moda y comodidad en cada paso</h1>
+  <p><a href="https://instagram.com/famonto_calzados" target="_blank" class="btn">Visítanos en Instagram</a></p>
+</div>
+
+<section id="productos">
+  <h2>Nuestros Productos</h2>
+  <div class="productos">
+    <div class="producto">
+      <img src="https://i.ibb.co/mFcKZDf/zapato1.jpg" alt="Zapato">
+      <h3>Calzado Deportivo</h3>
+      <p>Precio: 150.000 Gs.</p>
+      <a href="https://wa.me/595971369755" class="btn">Comprar</a>
+    </div>
+    <div class="producto">
+      <img src="https://i.ibb.co/wzM7Zrj/zapato2.jpg" alt="Zapato">
+      <h3>Sandalias</h3>
+      <p>Precio: 120.000 Gs.</p>
+      <a href="https://wa.me/595971369755" class="btn">Comprar</a>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros">
+  <h2>Sobre Nosotros</h2>
+  <p>En <b>FaMonTo Calzados</b> creemos que cada paso cuenta. Ofrecemos calzados de calidad a precios accesibles, con envío a todo Paraguay.</p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>📍 Hernandarias, Paraguay</p>
+  <p>📱 WhatsApp: <a href="https://wa.me/595971369755" target="_blank">+595 971 369755</a></p>
+  <p>📸 Instagram: <a href="https://instagram.com/famonto_calzados" target="_blank">@famonto_calzados</a></p>
+</section>
+
+</body>
+</html>
+
+
